@@ -1,4 +1,4 @@
-Welcome to the components wiki!
+## Components
 
 [Install](https://github.com/onsigbaar/components/wiki/Install)
 
