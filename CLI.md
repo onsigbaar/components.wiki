@@ -1,3 +1,5 @@
+### v0.4.3
+
 ``` bash
 php artisan component:setup
 
