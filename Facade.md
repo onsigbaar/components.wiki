@@ -1,5 +1,3 @@
-### v0.4.3
-
 ``` bash
 Component::all();
 
