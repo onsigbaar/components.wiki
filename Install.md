@@ -1,4 +1,4 @@
-### v0.4.3
+### v0.5.*
 
 ``` bash
 composer require onsigbaar/components
