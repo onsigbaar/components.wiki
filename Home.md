@@ -1,4 +1,4 @@
-## Components v0.4.3
+## Components v0.5.*
 
 [Install](https://github.com/onsigbaar/components/wiki/Install)
 
