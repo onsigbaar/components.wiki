@@ -1,3 +1,5 @@
+### v0.5.*
+
 ``` bash
 php artisan apic:setup
 
