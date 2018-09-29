@@ -1,3 +1,5 @@
+### v0.5.*
+
 ```bash
 Lang::get('component::group.name')
 
