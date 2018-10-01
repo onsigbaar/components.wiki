@@ -1,10 +1,23 @@
-### v0.5.*
+### v0.6
 
-```bash
-Lang::get('component::group.name')
+Calling Lang:
 
-View::make('component::index')
-View::make('component::partials.sidebar')
+```php
+Lang::get('blog::group.name');
 
-Config::get('component.name')
+@trans('blog::group.name');
+```
+
+Calling View:
+
+```php
+view('blog::index')
+
+view('blog::partials.sidebar')
+```
+
+Calling Config:
+
+```php
+Config::get('blog.name')
 ```
