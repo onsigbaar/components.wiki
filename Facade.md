@@ -1,6 +1,6 @@
 ### v0.6
 
-Get all modules.
+Get all components.
 
 ```php
 Component::all();
