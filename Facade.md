@@ -1,57 +1,187 @@
-### v0.5.*
+### v0.6
 
-``` bash
+Get all modules.
+
+```php
 Component::all();
+```
 
+Get all cached components.
+
+```php
 Component::getCached()
+```
 
+Get ordered components. The components will be ordered by the `priority` key in `module.json` file.
+
+```php
 Component::getOrdered();
+```
 
+Get scanned components.
+
+```php
 Component::scan();
+```
 
-Component::find('ComponentName'); # Component::get('ComponentName');
+Find a specific component.
 
-Component::findOrFail('ComponentName');
+```php
+Component::find('name');
+// OR
+Component::get('name');
+```
 
+Find a component, if there is one, return the `Component` instance, otherwise throw `Onsigbaar\Components\Exeptions\ModuleNotFoundException`.
+
+```php
+Component::findOrFail('component-name');
+```
+
+Get scanned paths.
+
+```php
 Component::getScanPaths();
+```
 
+Get all components as a collection instance.
+
+```php
 Component::toCollection();
+```
 
+Get components by the status. 1 for active and 0 for inactive.
+
+```php
 Component::getByStatus(1);
+```
 
-Component::has('ComponentName');
+Check the specified component. If it exists, will return `true`, otherwise `false`.
 
-Component::enabled();
+```php
+Component::has('blog');
+```
 
-Component::disabled();
+Get all enabled components.
 
+```php
+Component::allEnabled();
+```
+
+Get all disabled components.
+
+```php
+Component::allDisabled();
+```
+
+Get count of all components.
+
+```php
 Component::count();
+```
 
+Get component path.
+
+```php
 Component::getPath();
+```
 
+Register the components.
+
+```php
 Component::register();
+```
 
+Boot all available components.
+
+```php
 Component::boot();
+```
 
+Get all enabled components as collection instance.
+
+```php
 Component::collections();
+```
 
-Component::getComponentPath('ComponentName');
+Get component path from the specified component.
 
-Component::assetPath('ComponentName');
+```php
+Component::getModulePath('name');
+```
 
+Get assets path from the specified component.
+
+```php
+Component::assetPath('name');
+```
+
+Get config value from this package.
+
+```php
 Component::config('composer.vendor');
+```
 
+Get used storage path.
+
+```php
 Component::getUsedStoragePath();
+```
 
-Component::getUsedNow(); # Component::getUsed();
+Get used component for cli session.
 
-Component::setUsed('ComponentName');
+```php
+Component::getUsedNow();
+// OR
+Component::getUsed();
+```
 
+Set used component for cli session.
+
+```php
+Component::setUsed('name');
+```
+
+Get components's assets path.
+
+```php
 Component::getAssetsPath();
+```
 
-Component::asset('component::img/logo.img');
+Get asset url from specific component.
 
-Component::install('vendor/component');
+```php
+Component::asset('blog:img/logo.img');
+```
 
-Component::update('component');
+Install the specified component by given component name.
+
+```php
+Component::install('nwidart/hello');
+```
+
+Update dependencies for the specified component.
+
+```php
+Component::update('hello');
+```
+
+Add a macro to the component repository.
+
+```php
+Component::macro('hello', function() {
+    echo "I'm a macro";
+});
+```
+
+Call a macro from the component repository.
+
+```php
+Component::hello();
+```
+
+Get all required components of a component
+
+```php
+Component::getRequirements('component name');
 ```
