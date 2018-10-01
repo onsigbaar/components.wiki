@@ -3,21 +3,21 @@
 Calling Lang:
 
 ```php
-Lang::get('blog::group.name');
+Lang::get('component::group.name');
 
-@trans('blog::group.name');
+@trans('component::group.name');
 ```
 
 Calling View:
 
 ```php
-view('blog::index')
+view('component::index')
 
-view('blog::partials.sidebar')
+view('component::partials.sidebar')
 ```
 
 Calling Config:
 
 ```php
-Config::get('blog.name')
+Config::get('component.name')
 ```
